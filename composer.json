@@ -1,0 +1,16 @@
+{
+    "name": "wa1tongan/axis",
+    "license": "MIT",
+    "type": "project",
+    "authors": [
+        {
+            "name": "Jeremy Chin Jun Chen"
+        }
+    ],
+    "minimum-stability": "stable",
+    "require": {
+        "phpmailer/phpmailer": "^7.0",
+        "stripe/stripe-php": "^19.0",
+        "mpdf/mpdf": "^8.2"
+    }
+}

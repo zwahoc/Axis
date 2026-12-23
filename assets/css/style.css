@@ -1,0 +1,192 @@
+/* ==========================================
+   AXIS E-COMMERCE - CSS UTILITIES & THEME
+   SPORTY ATHLETIC DESIGN (Nike/Adidas/JD Inspired)
+   ========================================== */
+
+/* ===== 1. COLOR VARIABLES ===== */
+:root {
+    /* Primary Colors - Bold & Athletic */
+    --black: #000000;
+    --white: #ffffff;
+    --off-white: #f5f5f5;
+    --light-gray: #e5e5e5;
+    --mid-gray: #757575;
+    --dark-gray: #111111;
+    
+    /* Brand Accent Colors */
+    --primary-red: #ff0000;
+    --primary-red-dark: #cc0000;
+    --secondary-blue: #0066cc;
+    --secondary-green: #00ff00;
+    --accent-orange: #ff6600;
+    --accent-yellow: #ffd700;
+    
+    /* Sporty Backgrounds */
+    --bg-black: #000000;
+    --bg-dark: #111111;
+    --bg-light: #f5f5f5;
+    --bg-white: #ffffff;
+    --bg-gray: #e5e5e5;
+    
+    /* Text Colors */
+    --text-black: #000000;
+    --text-dark: #111111;
+    --text-gray: #757575;
+    --text-white: #ffffff;
+}
+
+/* ===== 2. GLOBAL STYLES ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Helvetica Neue', 'Arial', sans-serif;
+    font-size: 16px;
+    line-height: 1.5;
+    color: var(--text-black);
+    background-color: var(--bg-white);
+    overflow-x: hidden;
+    font-weight: 400;
+}
+
+/* ===== 3. UTILITY CLASSES ===== */
+
+/* Background Colors */
+.bg-black { background-color: var(--black); }
+.bg-dark { background-color: var(--dark-gray); }
+.bg-white { background-color: var(--white); }
+.bg-light { background-color: var(--off-white); }
+.bg-gray { background-color: var(--light-gray); }
+.bg-red { background-color: var(--primary-red); }
+
+/* Text Colors */
+.text-black { color: var(--text-black); }
+.text-dark { color: var(--text-dark); }
+.text-gray { color: var(--text-gray); }
+.text-white { color: var(--text-white); }
+.text-red { color: var(--primary-red); }
+
+/* Border Utilities */
+.border-black { border-color: var(--black) !important; }
+.border-white { border-color: var(--white) !important; }
+.border-gray { border-color: var(--light-gray) !important; }
+.border-red { border-color: var(--primary-red) !important; }
+
+/* Spacing */
+.p-0 { padding: 0; }
+.p-10 { padding: 10px; }
+.p-20 { padding: 20px; }
+.p-30 { padding: 30px; }
+.m-0 { margin: 0; }
+.m-10 { margin: 10px; }
+.m-20 { margin: 20px; }
+.m-30 { margin: 30px; }
+
+/* Flexbox Utilities */
+.flex-center { display: flex; justify-content: center; align-items: center; }
+.flex-between { display: flex; justify-content: space-between; align-items: center; }
+
+/* Border Radius */
+.rounded-0 { border-radius: 0; }
+.rounded-4 { border-radius: 4px; }
+.rounded-8 { border-radius: 8px; }
+.rounded-circle { border-radius: 50%; }
+
+/* Shadow Utilities */
+.shadow-sm { box-shadow: 0 1px 3px rgba(0, 0, 0, 0.12); }
+.shadow-md { box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15); }
+.shadow-lg { box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2); }
+
+/* ===== 4. ANIMATION KEYFRAMES ===== */
+
+/* Fade In */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Slide from Left */
+@keyframes slideInLeft {
+    from {
+        opacity: 0;
+        transform: translateX(-30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* Slide from Right */
+@keyframes slideInRight {
+    from {
+        opacity: 0;
+        transform: translateX(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* Scale In */
+@keyframes scaleIn {
+    from {
+        opacity: 0;
+        transform: scale(0.95);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+/* ===== 5. ANIMATION CLASSES ===== */
+.animate-fade-in {
+    animation: fadeIn 0.6s ease forwards;
+}
+
+.animate-slide-left {
+    animation: slideInLeft 0.6s ease forwards;
+}
+
+.animate-slide-right {
+    animation: slideInRight 0.6s ease forwards;
+}
+
+.animate-scale-in {
+    animation: scaleIn 0.6s ease forwards;
+}
+
+/* ===== 6. HOVER UTILITIES ===== */
+.hover-scale {
+    transition: transform 0.2s ease;
+}
+
+.hover-scale:hover {
+    transform: scale(1.05);
+}
+
+/* ===== 7. CONTENT WRAPPER ===== */
+.content-wrapper {
+    max-width: 1440px;
+    padding: 0px 30px;
+    margin: 60px auto;
+}
+
+/* ===== 8. RESPONSIVE UTILITIES ===== */
+@media (max-width: 768px) {
+    .content-wrapper {
+        padding: 0px 20px;
+        margin: 30px auto;
+    }
+}

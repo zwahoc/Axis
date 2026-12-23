@@ -1,0 +1,26 @@
+# Enable URL rewriting
+RewriteEngine On
+
+# If your site runs in a subfolder (e.g., http://localhost/Axis), set this.
+# If you later move to a vhost at the web root, change to `/` or remove.
+RewriteBase /Axis/
+
+# Block direct HTTP access to local settings, exports and internal files.
+RewriteRule (^|/)\. - [F,L]
+RewriteRule ^(database|config|app|vendor|docs|tests)(/|$) - [F,L,NC]
+RewriteRule ^pages/(admin(/|$)|includes/admin_) - [F,L,NC]
+RewriteRule ^(composer\.(json|lock)|.*\.(sql|log|md))$ - [F,L,NC]
+
+# Ensure the root URL ("/Axis/") hits index.php
+RewriteRule ^$ index.php [L]
+
+# Serve existing files and directories as-is
+RewriteCond %{REQUEST_FILENAME} -f [OR]
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteRule ^ - [L]
+
+# Route everything else to index.php and pass the path as `url`
+RewriteRule ^(.+)$ index.php?url=$1 [QSA,L]
+
+# Prefer PHP as the directory index if none specified
+DirectoryIndex index.php index.html

@@ -1,0 +1,2 @@
+# Hex-encoded image data makes line-by-line diffs impractical.
+database/images.sql -diff

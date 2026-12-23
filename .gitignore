@@ -1,0 +1,34 @@
+# Machine-local credentials
+.env
+.env.*
+!.env.example
+.htaccess.local
+*.pem
+*.key
+
+# Installed packages, runtime files and user content
+/vendor/
+/uploads/
+/tmp/
+/temp/
+/cache/
+*.log
+error_log
+
+# Local database exports
+*.sql
+!/database/schema.sql
+!/database/catalogue.sql
+!/database/images.sql
+!/database/automation.sql
+*.sql.gz
+*.dump
+
+# Editors and operating systems
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
