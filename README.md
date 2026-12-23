@@ -3,9 +3,13 @@
 <p align="center"><strong>Compare gym equipment by weight, size and price, then reserve the exact variant at checkout.</strong></p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/PHP-8.3-555B88" alt="Tested with PHP 8.3">
-  <img src="https://img.shields.io/badge/MySQL-8.0-00618A" alt="Tested with MySQL 8.0">
-  <a href="LICENSE"><img src="https://img.shields.io/badge/Licence-MIT-277545" alt="MIT licence"></a>
+  <img alt="PHP 8.3.14" src="https://img.shields.io/badge/PHP-8.3.14-777BB4">
+  <img alt="MySQL 8.0.40" src="https://img.shields.io/badge/MySQL-8.0.40-00758F">
+  <img alt="Apache 2.4.62" src="https://img.shields.io/badge/Apache-2.4.62-CB202E">
+  <img alt="Composer 2.9.5" src="https://img.shields.io/badge/Composer-2.9.5-885630">
+  <a href="composer.lock"><img alt="Stripe PHP SDK 19.0.0" src="https://img.shields.io/badge/Stripe%20PHP-19.0.0-635BFF"></a>
+  <a href="docs/setup.md"><img alt="Tested on macOS" src="https://img.shields.io/badge/tested%20on-macOS-555"></a>
+  <a href="LICENSE"><img alt="MIT licence" src="https://img.shields.io/badge/licence-MIT-2ea44f"></a>
 </p>
 
 ![Axis storefront with a runner on a treadmill and a Shop Now button leading to the catalogue](docs/screenshots/home.png)
